@@ -18,4 +18,3 @@
     <h1>Welcome to Hawaii</h1>
   </body>
 </html>
-
